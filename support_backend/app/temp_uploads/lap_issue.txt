@@ -1,0 +1,1 @@
+Battery voltage critically low. Laptop shutting down immediately when AC adapter is removed. Battery health report indicates 'Replace Soon'. Screen flickering observed at 15% charge.

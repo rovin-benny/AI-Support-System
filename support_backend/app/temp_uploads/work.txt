@@ -1,0 +1,1 @@
+"Hardware Failure Report: Model laptop-X2026. Device is non-responsive to power button. Charging indicator light is off. No signs of life after 30 minutes of troubleshooting. This is a total work-stopper as I have a client demo in one hour."
